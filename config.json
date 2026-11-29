@@ -1,0 +1,28 @@
+{
+  "pipeline_name": "Katomaran-Optimized-Visitor-Counter",
+  "version": "1.0.0",
+  "detection_frame_skip": 3,
+  "display": false,
+  "models": {
+    "detector_backend": "onnx",
+    "yolo_model": "models/yolov8n-face.onnx",
+    "arcface_model": "models/arcface.onnx",
+    "conf_threshold": 0.45,
+    "nms_iou_threshold": 0.45,
+    "input_size": [640, 640],
+    "cpu_threads": 4
+  },
+  "tracker": {
+    "iou_threshold": 0.30,
+    "similarity_threshold": 0.45,
+    "max_lost_frames": 30,
+    "min_hits_to_confirm": 1
+  },
+  "logging": {
+    "jsonl_path": "out/events.jsonl",
+    "log_file_path": "logs/events.log",
+    "crop_dir": "logs",
+    "database_path": "visitors.db",
+    "async_image_save": true
+  }
+}
