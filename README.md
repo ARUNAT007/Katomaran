@@ -78,8 +78,8 @@ Katomoran/
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/your-username/katomaran-visitor-counter.git
-cd katomaran-visitor-counter
+git clone https://github.com/ARUNAT007/Katomaran.git
+cd Katomaran
 ```
 
 ### Step 2: Create and Activate a Virtual Environment
